@@ -1,0 +1,119 @@
+/* Importação de fonte do Google Fonts para um toque mais elegante */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(135deg, #1a0a2a, #0a0a1a); /* Gradiente de fundo escuro */
+    color: #e0e0e0; /* Cor do texto principal */
+    padding: 30px;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+h1 {
+    font-family: 'Cinzel', serif; /* Fonte mais clássica para o título */
+    font-size: 3.5em; /* Aumenta o tamanho do título */
+    color: #ffcc66; /* Cor dourada para o título */
+    text-shadow: 0 0 15px rgba(255, 204, 102, 0.6); /* Sombra brilhante */
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.tarot-container {
+    margin-bottom: 40px;
+}
+
+#drawCardButton {
+    padding: 15px 35px; /* Mais padding */
+    font-size: 20px; /* Fonte maior */
+    background: linear-gradient(45deg, #6a1a7a, #8c3b9d); /* Gradiente no botão */
+    color: #fff;
+    border: none;
+    border-radius: 50px; /* Botão mais arredondado (pílula) */
+    cursor: pointer;
+    transition: all 0.4s ease; /* Transição mais suave */
+    box-shadow: 0 5px 20px rgba(106, 26, 122, 0.4); /* Sombra para profundidade */
+    text-transform: uppercase; /* Texto em maiúsculas */
+    letter-spacing: 1px;
+}
+
+#drawCardButton:hover {
+    background: linear-gradient(45deg, #8c3b9d, #6a1a7a); /* Inverte o gradiente no hover */
+    transform: translateY(-3px) scale(1.02); /* Pequeno efeito de elevação */
+    box-shadow: 0 8px 25px rgba(106, 26, 122, 0.6); /* Sombra mais pronunciada */
+}
+
+#card-display {
+    background-color: rgba(30, 30, 30, 0.9); /* Fundo semi-transparente */
+    border-radius: 15px;
+    padding: 40px; /* Mais padding */
+    max-width: 650px; /* Aumenta a largura máxima */
+    margin: 30px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7); /* Sombra forte */
+    display: none; /* Inicia oculto */
+    animation: fadeInScale 0.7s ease-in-out forwards; /* Animação mais elaborada */
+    border: 1px solid rgba(255, 204, 102, 0.3); /* Borda sutil dourada */
+}
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: translateY(30px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+#card-display.visible {
+    display: block;
+}
+
+.card-image {
+    width: 220px; /* Aumenta o tamanho da imagem */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Sombra para a imagem */
+    margin-bottom: 25px;
+    border: 3px solid #ffcc66; /* Borda dourada na imagem */
+}
+
+#card-display h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5em;
+    color: #ffcc66;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(255, 204, 102, 0.4);
+}
+
+.card-meaning p {
+    margin: 15px 0;
+    line-height: 1.8; /* Aumenta o espaçamento entre linhas */
+    font-size: 1.1em;
+    color: #c0c0c0; /* Cor mais clara para o texto */
+}
+
+.meaning-upright {
+    font-weight: bold;
+    color: #72f072; /* Verde mais vibrante */
+    text-shadow: 0 0 5px rgba(114, 240, 114, 0.5);
+}
+
+.meaning-reversed {
+    font-weight: bold;
+    color: #f07272; /* Vermelho mais vibrante */
+    text-shadow: 0 0 5px rgba(240, 114, 114, 0.5);
+}
+
+/* Estilo para links (Youtube) */
+#card-display a {
+    color: #8c3b9d; /* Cor do botão */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#card-display a:hover {
+    color: #ffcc66; /* Cor dourada no hover */
+    text-decoration: underline;
+}
